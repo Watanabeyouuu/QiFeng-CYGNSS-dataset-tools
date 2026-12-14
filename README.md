@@ -1,3 +1,10 @@
+<a href="https://qifengweather.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/QFLogo-dark.png">
+    <img src="assets/QFLogo.png" alt="QiFeng Weather" width="225">
+  </picture>
+</a>
+
 # QiFeng-CYGNSS: A Global Kilometre-Scale Tropical Cyclone Inner-Core Vector Wind Dataset
 
 <p align="center">
