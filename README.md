@@ -23,9 +23,7 @@ This repository provides data access tools for the **QiFeng-CYGNSS** dataset —
 
 The dataset is described in the companion data descriptor paper submitted to *Earth System Science Data* (Han et al., 2026a). The reconstruction methodology, validation, and ablation experiments are documented in the methodology preprint (Han et al., 2026b; [arXiv:2605.18477](https://arxiv.org/abs/2605.18477)).
 
-See [how QiFeng-CYGNSS infers wind direction from wind speed](https://qifengweather.com/research/#cygnss-vector-winds) on QiFeng Weather.
-
-**Name origin.** The name *QiFeng* (Chinese: 栖风, *qī fēng* — literally "the wind at rest") evokes the Chinese poetic image of 使风栖定，令无形之风归于完整之形 — "letting the wind settle, so that the formless wind returns to a complete form". The name reflects the dataset's purpose: gathering sparse, direction-free CYGNSS scalar observations and letting them coalesce into a structured kilometre-scale vector wind field.
+See [how QiFeng-CYGNSS infers wind direction from wind speed](https://qifengweather.com/research/#cygnss-vector-winds) and [what the name QiFeng means](https://qifengweather.com/).
 
 **Key characteristics:**
 
