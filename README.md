@@ -23,7 +23,11 @@ This repository provides data access tools for the **QiFeng-CYGNSS** dataset —
 
 The dataset is described in the companion data descriptor paper submitted to *Earth System Science Data* (Han et al., 2026a). The reconstruction methodology, validation, and ablation experiments are documented in the methodology preprint (Han et al., 2026b; [arXiv:2605.18477](https://arxiv.org/abs/2605.18477)).
 
-See [how QiFeng-CYGNSS infers wind direction from wind speed](https://qifengweather.com/research/#cygnss-vector-winds) and [what the name QiFeng means](https://qifengweather.com/).
+How QiFeng-CYGNSS infers wind direction from wind speed<br>
+<https://qifengweather.com/research/#cygnss-vector-winds>
+
+The name QiFeng<br>
+<https://qifengweather.com/>
 
 **Key characteristics:**
 
